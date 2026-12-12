@@ -1,10 +1,38 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Phainora</title>
+        <item>
+            <title>3.0.0 Beta 1</title>
+            <pubDate>Sat, 12 Dec 2026 16:14:55 +0200</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>3.0.0 Beta 1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Phainora 3.0.0 Beta 1 for Mac
+
+First public beta · Build 26 · macOS 14 or later · Apple silicon or Intel with a Metal-capable GPU.
+
+- Compare USGS and EMSC earthquake records on a 3D globe. Cut into Earth to see the depth of a selected earthquake.
+- Explore the Smithsonian volcano catalog, eruption histories, 32 snapshot views and video channels listed for 13 volcanoes. Availability varies by provider.
+- Replay historical tsunamis and compare model results with NOAA observations. Modeled waves are not real-time measurements.
+- Start in Simple mode. Use ⌘K to switch to Pro for seismic waveforms, cross sections, model checks and local research projects.
+
+## Installation
+
+Download the Phainora ZIP, unzip it and move Phainora to Applications. On first launch the coastal model downloads about 138 MiB of bathymetry in the background. Live data requires internet access. Check **Phainora → Check for Updates…** for new builds. Automatic checks are opt-in.
+
+**Research and education only.** This beta is not a warning system. Data may be delayed or incomplete. Follow official local authorities for emergency guidance. Back up important studies before trying a new beta.
+
+[Product and feedback](https://almostsensible.com/phainora/) · [Data credits and network use](https://almostsensible.com/phainora/notices.txt)
+]]></description>
+            <enclosure url="https://github.com/AlmostSensible/Phainora-docs/releases/download/v3.0.0-beta.1/Phainora-3.0.0-beta.1.zip" length="71809285" type="application/octet-stream" sparkle:edSignature="mcOk1dpOGEgcyXbqcB6zQthmUa8EiyCbbJlZEdyy1jsq876RFYgHgVKrtX6kEVY5wSQeHYApHoJPOWfShxJRDg=="/>
+        </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: rDByiMpRX2ldGNZpunezUir1sn/uEWmlcA4BcRGncbdTA4HESlWXKB+IL9VdqqWd2Iv93vTrCe10QeJvlYs5CA==
-length: 446
+</rss>
+<!-- sparkle-signatures:
+edSignature: qqSInfEbvsacsDAMIzGDyKJlqJmUOvhxd/CNxvgS0iRjY7wkPmg1pAXRMRO4+Ag/xsPt67PHbjE/48i6rmK7CQ==
+length: 2500
 -->
